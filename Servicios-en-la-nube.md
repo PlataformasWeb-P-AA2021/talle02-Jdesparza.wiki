@@ -4,11 +4,11 @@
 
 <h1 align="center"> 
     Universidad Técnica Particular de Loja
+
+    Ciencias de la Computación
 </h1>
 
 <h2 align="center">
-    Ciencias de la Computación
-
     Alumno:
 
     Jordy David Esparza Rivera
@@ -22,4 +22,4 @@
     Abril 2021 / Agosto 2021
 </h2>
 
-## hola
+## Amazon
