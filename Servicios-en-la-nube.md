@@ -134,20 +134,77 @@ Google Cloud te ofrece soluciones y tecnologías que te ayudaran a superar los d
 
 Es uno de los servicios que mas se usan dentro de google cloud, ya que te permite realizar algunas de las siguientes acciones:
 
+* Aprovechar las tecnologías de contenedores para obtener una gran flexibilidad
 
+* Compilar tu propia infraestructura basada en la nube para tener el máximo control y flexibilidad
+
+* Trabajar en un entorno sin servidores
+
+* Usar una plataforma de aplicación administrada
 
 ### Almacenamiento
 
+Se la usa comúnmente para almacenar algunos archivos multimedia, copias de seguridad y cualquier objeto similar a archivo. Los servicios de almacenamiento que ofrece google cloud son los siguientes:
+
+* Almacenamiento de datos coherente, escalable y de gran capacidad en **Cloud Storage**, el cual ofrece las siguientes modalidades:
+  * **Cloud Storage estándar** proporciona la máxima disponibilidad.
+  * **Cloud Storage Nearline** proporciona almacenamiento de archivos de bajo costo, ideal para los datos a los que se accede menos de una vez al mes.
+  * **Cloud Storage Coldline** proporciona un almacenamiento de archivos aún más económico, ideal para los datos a los que se accede menos de una vez por trimestre.
+  * **Cloud Storage Archive** proporciona el almacenamiento de archivos de menor costo para copias de seguridad y recuperación ante desastres, ideal para los datos a los que deseas acceder menos de una vez al año.
+
+* **Discos persistentes en Compute Engine**, para usar como almacenamiento principal en tus instancias.
+
+* Servidores de archivos NFS completamente administrados en **Filestore**, para almacenar datos de aplicaciones que se ejecutan en instancias de VM de Compute Engine o clústeres de GKE.
+
 ### Bases de datos
+
+Google Cloud te ofrece servicios de BD SQL y NoSQL, tales como:
+
+* Una base de datos SQL en **Cloud SQL**, que proporciona bases de datos MySQL o PostgreSQL.
+
+* Un servicio de base de datos relacional, esencial y completamente administrado en **Cloud Spanner** que ofrece coherencia transaccional a escala global, esquemas, consultas de SQL y replicación síncrona y automática a fin de lograr una alta disponibilidad.
+
+* Existen dos opciones para el almacenamiento de datos NoSQL: **Firestore** para datos similares a documentos y **Cloud Bigtable** para datos tabulares.
 
 ### Herramientas de redes
 
+Este servicio ayuda a balancear la carga del tráfico entre los recursos, además te ayuda a crear registros DNS y conectar tu red existente con la de Google. A continuación se redactan algunas de sus funcionalidades:
+
+* **Balanceo de cargas**: para cuando tengas que distribuir la carga de trabajo en varias instancias con el tiempo.
+
+* **Cloud DNS**: Para publicar y mantener registros de sistema de nombres de dominio (DNS) mediante la misma infraestructura que usa Google.
+
 ### Macrodatos
+
+Este tipo de servicio te permite procesar y consultar macrodatos en la nube a fin de obtener respuestas a preguntas complicadas con rapidez. 
+
+#### Análisis de datos
+
+**BigQuery** ofrece servicios de análisis de datos. Con este servicio, puedes realizar las siguientes acciones:
+
+* Crear esquemas personalizados para organizar conjuntos de datos y tablas.
+
+* Usar comandos similares a los de SQL para consultar conjuntos de datos masivos de forma muy rápida. **BigQuery** está diseñado y optimizado para proporcionar velocidad.
+
+* Usar la IU web, la interfaz de línea de comandos o la API.
+
+* Administrar datos y protegerlos mediante permisos
+
+#### Procesamiento de datos por lotes y de transmisión
+
+Dataflow es ideal para el procesamiento de grandes volúmenes, en especial cuando las tareas de procesamiento se pueden dividir de manera clara y sencilla en cargas de trabajo paralelas. Además, es idóneo para las tareas de extracción, transformación y carga (ETL), que resultan útiles en la transferencia de datos entre distintos medios de almacenamiento, la transformación de datos a un formato más conveniente o la carga de datos en un sistema de almacenamiento nuevo.
+
+#### Mensajería asíncrona
+
+**Pub/Sub** es un servicio que permite que tu aplicación envíe mensajes, como estructuras de datos **JSON**, hacia una unidad de publicación conocida como tema, los cuales debido a que son un recurso global, las demás aplicaciones de tus proyectos se pueden suscribir a ellos a fin de recibir los mensajes mediante solicitudes HTTP o cuerpos de respuesta.
 
 ### Aprendizaje automático
 
+En este tipo de servicio puedes usar API con modelos previamente entrenados que se optimizaron para aplicaciones específicas, o bien compilar y entrenar tus propios modelos sofisticados y a gran escala, mediante un marco de trabajo administrado de TensorFlow.
 
+#### AI Platform
 
+Se usa para entrenar tus modelos de aprendizaje automático a gran escala y alojar modelos entrenados a fin de realizar predicciones sobre los datos nuevos de la nube. Además administra los recursos de procesamiento que tu trabajo de entrenamiento necesita para ejecutarse, de forma que te puedas enfocar más en tu modelo que en la configuración del hardware o la administración de recursos.
 
 # Bibliografía
 https://aws.amazon.com/es/what-is-aws/?nc1=f_cc
