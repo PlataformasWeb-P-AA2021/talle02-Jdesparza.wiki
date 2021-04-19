@@ -45,10 +45,12 @@ AWS ofrece una gama completa de servicios para que almacene, tenga acceso, contr
 
 * **Familia de productos AWS Snow**: Dispositivos de almacenamiento e informática de borde físicos para entornos duros o desconectados.
 
+### Bases de datos AWS
 
-
+Con las bases de datos de AWS, no tiene que preocuparse de las tareas de administración de bases de datos como el aprovisionamiento de servidores, la aplicación de parches, la configuración o las copias de seguridad. Además cabe recalcar que estas están diseñadas para soportar cargas de trabajo empresariales de importancia crítica y ofrecen alta disponibilidad, confiabilidad y seguridad.
 
 
 # Bibliografía
 https://aws.amazon.com/es/what-is-aws/?nc1=f_cc
+
 https://aws.amazon.com/es/products/storage/
